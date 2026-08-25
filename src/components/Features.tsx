@@ -29,7 +29,7 @@ function PriceGuaranteeWidget() {
         <div className="flex flex-col">
           <span className="text-[9px] font-semibold uppercase tracking-wider text-muted-foreground/60">Others charge</span>
           <span className="mt-0.5 text-2xl font-extrabold text-muted-foreground/40 line-through">
-            $299
+            £299
           </span>
         </div>
 
@@ -48,7 +48,7 @@ function PriceGuaranteeWidget() {
             transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
             className="mt-0.5 text-3xl font-black text-foreground"
           >
-            $249
+            £249
           </motion.span>
         </div>
       </div>
@@ -107,7 +107,7 @@ function SupportWidget() {
             <span className="absolute bottom-0 right-0 size-1.5 rounded-full bg-emerald-500 ring-1 ring-background animate-pulse" />
           </div>
           <div className="rounded-xl rounded-tl-none bg-card border border-border px-2.5 py-1.5 text-foreground/90 font-medium">
-            Flight changed with $0 fee! ✈️
+            Flight changed with £0 fee! ✈️
           </div>
         </motion.div>
       )}

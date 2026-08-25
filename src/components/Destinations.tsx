@@ -2,9 +2,13 @@ import { useRef, useState, useCallback, useEffect } from "react"
 import { ArrowLeft, ArrowRight, MapPin, Plane, Star } from "lucide-react"
 import { motion, useMotionValue, animate } from "motion/react"
 
-import { cn } from "@/lib/utils"
+import { cn, formatPrice } from "@/lib/utils"
 import { destinations } from "@/data/destinations"
 import type { Destination } from "@/data/destinations"
+import {
+  BookingInquiryModal,
+  type BookingInquiryContext,
+} from "@/components/BookingInquiryModal"
 
 const DESKTOP_CARD_W = 320
 const GAP_DESKTOP = 20
@@ -15,10 +19,12 @@ const MOBILE_BREAKPOINT = 640
 function DestinationCard({
   destination,
   onClick,
+  onBook,
   compact,
 }: {
   destination: Destination
   onClick?: () => void
+  onBook?: () => void
   compact?: boolean
 }) {
   return (
@@ -72,13 +78,20 @@ function DestinationCard({
               from
             </p>
             <p className="text-lg font-extrabold text-white sm:text-xl">
-              ${destination.priceFrom}
+              {formatPrice(destination.priceFrom)}
             </p>
           </div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-bold text-primary shadow-md transition-all duration-300 group-hover:gap-2.5 group-hover:bg-primary group-hover:text-primary-foreground sm:px-4 sm:py-2">
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation()
+              onBook?.()
+            }}
+            className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-bold text-primary shadow-md transition-all duration-300 group-hover:gap-2.5 group-hover:bg-primary group-hover:text-primary-foreground sm:px-4 sm:py-2"
+          >
             Book now
             <ArrowRight className="size-3.5" />
-          </span>
+          </button>
         </div>
       </div>
     </article>
@@ -106,6 +119,8 @@ export function Destinations() {
 
   const [current, setCurrent] = useState(0)
   const [dragging, setDragging] = useState(false)
+  const [inquiryOpen, setInquiryOpen] = useState(false)
+  const [inquiryContext, setInquiryContext] = useState<BookingInquiryContext>()
   const [layout, setLayout] = useState<CarouselLayout>(() =>
     measureCarouselLayout(
       typeof window !== "undefined" ? window.innerWidth - 32 : DESKTOP_CARD_W
@@ -271,6 +286,13 @@ export function Destinations() {
                     destination={dest}
                     compact={layout.isMobile}
                     onClick={() => !dragging && goTo(i)}
+                    onBook={() => {
+                      if (dragging) return
+                      setInquiryContext({
+                        destination: `${dest.city}, ${dest.country}`,
+                      })
+                      setInquiryOpen(true)
+                    }}
                   />
                 </motion.div>
               ))}
@@ -299,6 +321,12 @@ export function Destinations() {
           Swipe or tap arrows to explore
         </p>
       </div>
+
+      <BookingInquiryModal
+        open={inquiryOpen}
+        onOpenChange={setInquiryOpen}
+        context={inquiryContext}
+      />
     </section>
   )
 }

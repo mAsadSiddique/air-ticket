@@ -27,15 +27,15 @@ const CONTACT_INFO = [
   },
   {
     label: "Phone",
-    value: "+1 (800) 555-FLAR (3527)",
+    value: "0203 400 8444",
     icon: Phone,
-    href: "tel:+18005553527",
+    href: "tel:+442034008444",
   },
   {
     label: "Email",
-    value: "support@flightair.com",
+    value: "info@flightair.com",
     icon: Mail,
-    href: "mailto:support@flightair.com",
+    href: "mailto:info@flightair.com",
   },
   {
     label: "Response time",
@@ -463,13 +463,13 @@ export function ContactPage() {
                 help you find the right option.
               </p>
               <a
-                href="tel:+18005553527"
+                href="tel:+442034008444"
                 className="mt-5 inline-flex items-center gap-3 text-lg font-bold text-primary transition-colors hover:text-primary/80"
               >
                 <span className="flex size-10 items-center justify-center rounded-full bg-primary/10">
                   <Phone className="size-5" />
                 </span>
-                +1 (800) 555-FLAR
+                0203 400 8444
               </a>
               <p className="mt-4 text-xs text-muted-foreground">
                 Mon–Fri 8am–8pm PT · Sat–Sun 9am–5pm PT

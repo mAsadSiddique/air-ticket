@@ -64,7 +64,7 @@ function SelectMockup() {
             <span className="text-[8px] text-muted-foreground">08:30 AM • Non-stop</span>
           </div>
         </div>
-        <span className="text-[10px] font-extrabold text-foreground">$249</span>
+        <span className="text-[10px] font-extrabold text-foreground">£249</span>
       </div>
 
       <div className={cn(
@@ -78,7 +78,7 @@ function SelectMockup() {
             <span className="text-[8px] text-muted-foreground">11:15 AM • 1 stop</span>
           </div>
         </div>
-        <span className="text-[10px] font-extrabold text-foreground">$199</span>
+        <span className="text-[10px] font-extrabold text-foreground">£199</span>
       </div>
     </div>
   )

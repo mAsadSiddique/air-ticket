@@ -8,7 +8,7 @@ import {
 
 const testimonials: TestimonialItem[] = [
   {
-    text: "Booked a round-trip to Tokyo in under 3 minutes. The price alert saved me almost $200!",
+    text: "Booked a round-trip to Tokyo in under 3 minutes. The price alert saved me almost £200!",
     image: "https://randomuser.me/api/portraits/women/44.jpg",
     name: "Amara Okafor",
     role: "Frequent Flyer",

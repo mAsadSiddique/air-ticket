@@ -5,6 +5,17 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
+const gbpFormatter = new Intl.NumberFormat("en-GB", {
+  style: "currency",
+  currency: "GBP",
+  maximumFractionDigits: 0,
+})
+
+/** Format a fare in UK pounds sterling. */
+export function formatPrice(amount: number): string {
+  return gbpFormatter.format(amount)
+}
+
 /** Scroll to a section id, offset for the fixed navbar. */
 export function scrollToSection(id: string) {
   if (id === "top") {

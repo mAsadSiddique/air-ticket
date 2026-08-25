@@ -1,10 +1,15 @@
+import { useState } from "react"
 import { motion } from "framer-motion"
 import { ArrowRight, Plane } from "lucide-react"
 
-import { cn } from "@/lib/utils"
+import { cn, formatPrice } from "@/lib/utils"
 import { cities } from "@/data/flights"
 import type { FlightResult } from "@/data/flights"
 import { useFlightSearch } from "@/context/FlightSearchContext"
+import {
+  BookingInquiryModal,
+  type BookingInquiryContext,
+} from "@/components/BookingInquiryModal"
 
 function cityLabel(code: string) {
   const city = cities.find((c) => c.code === code)
@@ -35,10 +40,12 @@ function FlightCard({
   flight,
   index,
   cheapest,
+  onSelect,
 }: {
   flight: FlightResult
   index: number
   cheapest: boolean
+  onSelect: () => void
 }) {
   return (
     <motion.div
@@ -87,9 +94,10 @@ function FlightCard({
       </div>
 
       <div className="flex items-center justify-between gap-4 sm:flex-col sm:items-end sm:justify-center">
-        <p className="text-2xl font-extrabold text-primary">${flight.price}</p>
+        <p className="text-2xl font-extrabold text-primary">{formatPrice(flight.price)}</p>
         <button
           type="button"
+          onClick={onSelect}
           className="rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-transform hover:scale-105 active:scale-95"
         >
           Select
@@ -101,6 +109,8 @@ function FlightCard({
 
 export function FlightResults() {
   const { hasSearched, isLoading, results, form } = useFlightSearch()
+  const [inquiryOpen, setInquiryOpen] = useState(false)
+  const [inquiryContext, setInquiryContext] = useState<BookingInquiryContext>()
 
   return (
     <section
@@ -133,11 +143,23 @@ export function FlightResults() {
                     flight={flight}
                     index={i}
                     cheapest={i === 0}
+                    onSelect={() => {
+                      setInquiryContext({
+                        flightLabel: `${flight.airline} · ${cityLabel(form.fromCode)} to ${cityLabel(form.toCode)}`,
+                      })
+                      setInquiryOpen(true)
+                    }}
                   />
                 ))}
           </div>
         </div>
       )}
+
+      <BookingInquiryModal
+        open={inquiryOpen}
+        onOpenChange={setInquiryOpen}
+        context={inquiryContext}
+      />
     </section>
   )
 }

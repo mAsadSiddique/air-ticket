@@ -6,8 +6,8 @@ import { motion } from "framer-motion"
 import { cn, scrollToSection } from "@/lib/utils"
 import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler"
 
-const SUPPORT_PHONE = "+1 (800) 555-FLAR"
-const SUPPORT_PHONE_HREF = "tel:+18005553527"
+const SUPPORT_PHONE = "0203 400 8444"
+const SUPPORT_PHONE_HREF = "tel:+442034008444"
 
 const phoneButtonClass =
   "inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full border border-white/10 bg-primary px-2.5 py-2 text-[11px] font-semibold text-primary-foreground shadow-md shadow-primary/20 transition-all hover:brightness-110 min-[400px]:gap-2 min-[400px]:px-3 min-[400px]:text-xs sm:px-4 sm:py-2.5 sm:text-sm"
