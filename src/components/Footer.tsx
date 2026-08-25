@@ -99,43 +99,48 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-10">
           {/* Brand */}
           <div className="lg:col-span-5">
-            <div className="flex flex-col items-start gap-3">
-              <Link
-                to="/"
-                onClick={(e) => {
-                  if (location.pathname === "/") {
-                    e.preventDefault()
-                    scrollToSection("top")
-                  } else {
-                    window.scrollTo({ top: 0, left: 0 })
-                  }
-                }}
-                className="inline-flex items-center"
-                aria-label="Flight Air home"
-              >
-                <img
-                  src="/logo.svg"
-                  alt="Flight Air"
-                  className="h-9 w-auto sm:h-11"
-                />
-              </Link>
+            <Link
+              to="/"
+              onClick={(e) => {
+                if (location.pathname === "/") {
+                  e.preventDefault()
+                  scrollToSection("top")
+                } else {
+                  window.scrollTo({ top: 0, left: 0 })
+                }
+              }}
+              className="inline-flex items-center"
+              aria-label="Flight Air home"
+            >
+              <img
+                src="/logo.svg"
+                alt="Flight Air"
+                className="h-9 w-auto sm:h-11"
+              />
+            </Link>
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
+              {FOOTER_DISCLAIMER_TEXT}
+            </p>
+            <div className="mt-5 flex flex-wrap items-center gap-4">
               <a
                 href="https://www.caa.co.uk/atol-protection/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex shrink-0 items-center"
-                aria-label="ATOL Protected — Civil Aviation Authority"
+                aria-label="ATOL Protected 74904"
               >
                 <img
-                  src="/atol-logo.png"
-                  alt="ATOL Protected"
-                  className="h-14 w-14 sm:h-16 sm:w-16"
+                  src="/atol-logo.jpg"
+                  alt="ATOL Protected 74904"
+                  className="h-14 w-14 object-contain sm:h-16 sm:w-16"
                 />
               </a>
+              <img
+                src="/iata-logo.jpg"
+                alt="IATA Accredited Agent"
+                className="h-12 w-auto object-contain sm:h-14"
+              />
             </div>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
-              {FOOTER_DISCLAIMER_TEXT}
-            </p>
           </div>
 
           {/* Link columns */}
