@@ -193,7 +193,7 @@ export function Footer() {
                   className="inline-flex items-center gap-2.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
                 >
                   <Mail className="size-4 shrink-0 text-primary" />
-                  info@getaticket.co.uk
+                  info@flightair.co.uk
                 </a>
               </li>
             </ul>
