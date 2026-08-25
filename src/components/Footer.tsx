@@ -124,19 +124,13 @@ export function Footer() {
               {FOOTER_DISCLAIMER_TEXT}
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-4">
-              <a
-                href="https://www.caa.co.uk/atol-protection/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex shrink-0 items-center"
-                aria-label="ATOL Protected 74904"
-              >
+
                 <img
                   src="/atol-logo.jpg"
                   alt="ATOL Protected 74904"
                   className="h-14 w-14 object-contain sm:h-16 sm:w-16"
                 />
-              </a>
+
               <img
                 src="/iata-logo.jpg"
                 alt="IATA Accredited Agent"
