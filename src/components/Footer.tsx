@@ -1,6 +1,8 @@
 import { Link, useLocation, useNavigate } from "react-router-dom"
 import { Mail, MapPin, Phone } from "lucide-react"
 
+const SUPPORT_PHONE = "0203 400 8444"
+
 import { scrollToSection } from "@/lib/utils"
 import {
   FOOTER_ATOL_TEXT,
@@ -182,7 +184,7 @@ export function Footer() {
                   className="inline-flex items-center gap-2.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
                 >
                   <Phone className="size-4 shrink-0 text-primary" />
-                  0203 523 0106
+                  {SUPPORT_PHONE}
                 </a>
               </li>
               <li>
