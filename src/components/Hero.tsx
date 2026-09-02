@@ -94,7 +94,7 @@ export function Hero() {
             <span className="flex size-6 items-center justify-center rounded-full bg-primary/10">
               <Sparkles className="size-3.5" />
             </span>
-            Trusted by 850K+ travelers worldwide
+            Trusted by thousands of travellers worldwide
           </motion.div>
 
           <h1 className="text-balance text-4xl font-extrabold leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-6xl">

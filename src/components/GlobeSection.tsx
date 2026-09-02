@@ -43,7 +43,7 @@ const STATS = [
     icon: MapPin,
   },
   {
-    label: "Happy travelers",
+    label: "Happy travellers",
     value: 850,
     suffix: "K+",
     icon: Users,

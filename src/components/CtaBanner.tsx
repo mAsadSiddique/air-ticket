@@ -75,7 +75,7 @@ export function CtaBanner() {
                 </h2>
 
                 <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
-                  Join 850K+ travelers who trust Flight Air for effortless,
+                  Join thousands of travellers who trust Flight Air for effortless,
                   affordable flight booking — anywhere in the world.
                 </p>
 

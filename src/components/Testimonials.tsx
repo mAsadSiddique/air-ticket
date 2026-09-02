@@ -17,7 +17,7 @@ const testimonials: TestimonialItem[] = [
     text: "Flight Air's support team rebooked my connecting flight at 2am without any hassle. Incredible service.",
     image: "https://randomuser.me/api/portraits/men/32.jpg",
     name: "Liam Chen",
-    role: "Business Traveler",
+    role: "Business Traveller",
   },
   {
     text: "The cleanest flight search UI I've used. My e-ticket landed in my inbox seconds after booking.",
@@ -32,7 +32,7 @@ const testimonials: TestimonialItem[] = [
     role: "Digital Nomad",
   },
   {
-    text: "Found a nonstop to Bali that three other sites didn't even show. Best price guarantee sealed the deal.",
+    text: "Found a non-stop to Bali that three other sites didn't even show. Best price guarantee sealed the deal.",
     image: "https://randomuser.me/api/portraits/women/26.jpg",
     name: "Priya Nair",
     role: "Adventure Seeker",
@@ -59,7 +59,7 @@ const testimonials: TestimonialItem[] = [
     text: "Finally a booking site that doesn't hide fees. What you see is what you pay. Highly recommend.",
     image: "https://randomuser.me/api/portraits/women/55.jpg",
     name: "Hannah Brooks",
-    role: "Family Traveler",
+    role: "Family Traveller",
   },
 ]
 
@@ -87,7 +87,7 @@ export function Testimonials() {
           </span>
 
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            Loved by travelers everywhere
+            Loved by travellers everywhere
           </h2>
           <p className="mt-3 text-base text-muted-foreground">
             See what our customers have to say about booking with Flight Air.

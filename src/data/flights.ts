@@ -96,7 +96,7 @@ export function generateMockResults(
       duration: `${durationHours}h ${durationMinutes}m`,
       stops,
       stopLabel:
-        stops === 0 ? "Nonstop" : stops === 1 ? "1 stop" : `${stops} stops`,
+        stops === 0 ? "Non-stop" : stops === 1 ? "1 stop" : `${stops} stops`,
       price,
       from: fromCode,
       to: toCode,

@@ -396,7 +396,7 @@ function PassengerSelector({
             <Users className="size-4" />
           </span>
           <span className="truncate text-sm font-semibold text-foreground">
-            {total} {total === 1 ? "Traveler" : "Travelers"}
+            {total} {total === 1 ? "Traveller" : "Travellers"}
           </span>
           <ChevronDown className="ml-auto size-3.5 text-muted-foreground/70" />
         </span>
@@ -410,7 +410,7 @@ function PassengerSelector({
           <Users />
         </FieldIcon>
         <span className="min-w-0 flex-1 truncate text-sm font-semibold leading-none text-foreground">
-          {total} {total === 1 ? "Traveler" : "Travelers"}
+          {total} {total === 1 ? "Traveller" : "Travellers"}
         </span>
         <ChevronDown className="size-4 shrink-0 text-muted-foreground/70" />
       </button>

@@ -59,7 +59,7 @@ const HELP_TOPICS = [
   {
     title: "Groups & corporate",
     description:
-      "Traveling with ten or more passengers or booking for your company? Get tailored quotes and dedicated support.",
+      "Travelling with ten or more passengers or booking for your company? Get tailored quotes and dedicated support.",
   },
 ] as const
 

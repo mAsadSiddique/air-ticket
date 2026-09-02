@@ -152,10 +152,10 @@ export function BookingInquiryModal({
               <ShieldCheck className="size-6" />
             </div>
             <h3 className="mt-4 text-lg font-bold tracking-tight text-foreground">
-              Inquiry sent
+              Enquiry sent
             </h3>
             <p className="mx-auto mt-1.5 max-w-sm text-sm leading-relaxed text-muted-foreground">
-              Thanks, {form.leadName.trim().split(" ")[0] || "traveler"}. We&apos;ll
+              Thanks, {form.leadName.trim().split(" ")[0] || "traveller"}. We&apos;ll
               be in touch shortly with your quote.
             </p>
             <Button
@@ -321,7 +321,7 @@ export function BookingInquiryModal({
                 disabled={submitting}
                 className="h-11 w-full rounded-xl font-semibold shadow-md shadow-primary/20 sm:w-auto sm:min-w-[160px]"
               >
-                {submitting ? "Sending…" : "Send Inquiry"}
+                {submitting ? "Sending…" : "Send Enquiry"}
                 {!submitting && <Send className="size-4" />}
               </Button>
             </div>

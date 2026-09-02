@@ -106,7 +106,7 @@ export function AboutPage() {
             Making travel planning simpler
           </h1>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
-            At Flight Air, we help travelers find competitive flight and holiday
+            At Flight Air, we help travellers find competitive flight and holiday
             options for destinations around the world.
           </p>
           <p className="mt-3 text-base leading-relaxed text-muted-foreground">
